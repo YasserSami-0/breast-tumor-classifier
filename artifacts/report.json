@@ -1,0 +1,212 @@
+{
+  "dataset": {
+    "rows": 569,
+    "features": 8,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "class_counts": {
+      "benign (0)": 357,
+      "malignant (1)": 212
+    },
+    "minority_share": 0.373,
+    "iqr_outliers_per_feature": {
+      "mean radius": 14,
+      "mean texture": 7,
+      "mean perimeter": 13,
+      "mean area": 25,
+      "mean smoothness": 6,
+      "mean compactness": 16,
+      "mean concavity": 18,
+      "mean symmetry": 15
+    },
+    "feature_summary": {
+      "mean radius": {
+        "count": 569.0,
+        "mean": 14.127,
+        "std": 3.524,
+        "min": 6.981,
+        "25%": 11.7,
+        "50%": 13.37,
+        "75%": 15.78,
+        "max": 28.11
+      },
+      "mean texture": {
+        "count": 569.0,
+        "mean": 19.29,
+        "std": 4.301,
+        "min": 9.71,
+        "25%": 16.17,
+        "50%": 18.84,
+        "75%": 21.8,
+        "max": 39.28
+      },
+      "mean perimeter": {
+        "count": 569.0,
+        "mean": 91.969,
+        "std": 24.299,
+        "min": 43.79,
+        "25%": 75.17,
+        "50%": 86.24,
+        "75%": 104.1,
+        "max": 188.5
+      },
+      "mean area": {
+        "count": 569.0,
+        "mean": 654.889,
+        "std": 351.914,
+        "min": 143.5,
+        "25%": 420.3,
+        "50%": 551.1,
+        "75%": 782.7,
+        "max": 2501.0
+      },
+      "mean smoothness": {
+        "count": 569.0,
+        "mean": 0.096,
+        "std": 0.014,
+        "min": 0.053,
+        "25%": 0.086,
+        "50%": 0.096,
+        "75%": 0.105,
+        "max": 0.163
+      },
+      "mean compactness": {
+        "count": 569.0,
+        "mean": 0.104,
+        "std": 0.053,
+        "min": 0.019,
+        "25%": 0.065,
+        "50%": 0.093,
+        "75%": 0.13,
+        "max": 0.345
+      },
+      "mean concavity": {
+        "count": 569.0,
+        "mean": 0.089,
+        "std": 0.08,
+        "min": 0.0,
+        "25%": 0.03,
+        "50%": 0.062,
+        "75%": 0.131,
+        "max": 0.427
+      },
+      "mean symmetry": {
+        "count": 569.0,
+        "mean": 0.181,
+        "std": 0.027,
+        "min": 0.106,
+        "25%": 0.162,
+        "50%": 0.179,
+        "75%": 0.196,
+        "max": 0.304
+      }
+    }
+  },
+  "cv_on_train": {
+    "majority_baseline": {
+      "roc_auc": {
+        "mean": 0.5,
+        "std": 0.0
+      },
+      "pr_auc": {
+        "mean": 0.374,
+        "std": 0.0
+      },
+      "f1": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "logistic_regression": {
+      "roc_auc": {
+        "mean": 0.984,
+        "std": 0.007
+      },
+      "pr_auc": {
+        "mean": 0.979,
+        "std": 0.007
+      },
+      "f1": {
+        "mean": 0.916,
+        "std": 0.015
+      }
+    },
+    "knn": {
+      "roc_auc": {
+        "mean": 0.963,
+        "std": 0.016
+      },
+      "pr_auc": {
+        "mean": 0.948,
+        "std": 0.012
+      },
+      "f1": {
+        "mean": 0.913,
+        "std": 0.025
+      }
+    }
+  },
+  "selected_model": "logistic_regression",
+  "test_results": {
+    "majority_baseline": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.3684210526315789,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.631578947368421,
+      "brier": 0.3684210526315789,
+      "confusion_matrix": {
+        "tn": 72,
+        "fp": 0,
+        "fn": 42,
+        "tp": 0
+      }
+    },
+    "logistic_regression": {
+      "roc_auc": 0.9814814814814815,
+      "pr_auc": 0.972960060304414,
+      "f1": 0.8809523809523809,
+      "precision": 0.8809523809523809,
+      "recall": 0.8809523809523809,
+      "accuracy": 0.9122807017543859,
+      "brier": 0.051106277515962535,
+      "confusion_matrix": {
+        "tn": 67,
+        "fp": 5,
+        "fn": 5,
+        "tp": 37
+      },
+      "roc_auc_95ci_bootstrap": [
+        0.959,
+        0.997
+      ]
+    },
+    "knn": {
+      "roc_auc": 0.9755291005291005,
+      "pr_auc": 0.9628439721753363,
+      "f1": 0.9285714285714286,
+      "precision": 0.9285714285714286,
+      "recall": 0.9285714285714286,
+      "accuracy": 0.9473684210526315,
+      "brier": 0.04842105263157895,
+      "confusion_matrix": {
+        "tn": 69,
+        "fp": 3,
+        "fn": 3,
+        "tp": 39
+      }
+    }
+  },
+  "leakage_check": "imputer and scaler fitted on training split only (asserted)",
+  "feature_importance_permutation": {
+    "mean texture": 0.0259,
+    "mean concavity": 0.0212,
+    "mean radius": 0.0205,
+    "mean smoothness": 0.0186,
+    "mean area": 0.0171,
+    "mean perimeter": 0.017,
+    "mean symmetry": 0.0,
+    "mean compactness": -0.0002
+  }
+}

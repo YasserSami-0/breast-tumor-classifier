@@ -1,0 +1,73 @@
+{
+  "features": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean symmetry"
+  ],
+  "ranges": {
+    "mean radius": {
+      "min": 6.981,
+      "max": 28.11,
+      "median": 13.37,
+      "mean": 14.127291739894552,
+      "std": 3.5240488262120775
+    },
+    "mean texture": {
+      "min": 9.71,
+      "max": 39.28,
+      "median": 18.84,
+      "mean": 19.289648506151142,
+      "std": 4.301035768166949
+    },
+    "mean perimeter": {
+      "min": 43.79,
+      "max": 188.5,
+      "median": 86.24,
+      "mean": 91.96903339191564,
+      "std": 24.298981038754906
+    },
+    "mean area": {
+      "min": 143.5,
+      "max": 2501.0,
+      "median": 551.1,
+      "mean": 654.8891036906855,
+      "std": 351.914129181653
+    },
+    "mean smoothness": {
+      "min": 0.05263,
+      "max": 0.1634,
+      "median": 0.09587,
+      "mean": 0.0963602811950791,
+      "std": 0.01406412813767362
+    },
+    "mean compactness": {
+      "min": 0.01938,
+      "max": 0.3454,
+      "median": 0.09263,
+      "mean": 0.10434098418277679,
+      "std": 0.052812757932512194
+    },
+    "mean concavity": {
+      "min": 0.0,
+      "max": 0.4268,
+      "median": 0.06154,
+      "mean": 0.0887993158172232,
+      "std": 0.07971980870789348
+    },
+    "mean symmetry": {
+      "min": 0.106,
+      "max": 0.304,
+      "median": 0.1792,
+      "mean": 0.18116186291739894,
+      "std": 0.027414281336035715
+    }
+  },
+  "threshold": 0.5,
+  "selected_model": "logistic_regression",
+  "positive_class": "malignant"
+}
